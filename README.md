@@ -2,7 +2,7 @@
 
 Programa para escribir guiones de cine, televisión y teatro en Windows. En español, sin cuenta y sin conexión: tus guiones se quedan en tu computadora.
 
-### [⬇ Descargar la versión más reciente](https://github.com/creativojoc-cloud/esc-descargas/releases/latest/download/esc-setup.exe)
+### [⬇ Descargar la versión más reciente (.zip)](https://github.com/creativojoc-cloud/esc-descargas/releases/latest/download/esc.zip)
 
 ![Editor de guion con el panel de escenas](imagenes/guion.png)
 
@@ -10,9 +10,10 @@ Programa para escribir guiones de cine, televisión y teatro en Windows. En espa
 
 ## Instalar
 
-1. Descarga `esc-setup.exe` del enlace de arriba. Si ya tienes esc, guarda tu guion y ciérrala.
-2. Abre el archivo y sigue los pasos. Tus guiones y ajustes se conservan.
-3. Si Windows avisa que no reconoce el editor: *Más información → Ejecutar de todas formas*.
+1. Descarga `esc.zip` del enlace de arriba. Clic derecho en el archivo → *Extraer todo*.
+2. Si ya tienes esc, guarda tu guion y ciérrala.
+3. Abre `esc-setup.exe` y sigue los pasos. Tus guiones y ajustes se conservan.
+4. Si Windows avisa que no reconoce el editor: *Más información → Ejecutar de todas formas*.
 
 **Actualizaciones:** esc revisa sola al abrir y cada hora. Para revisarlo en el momento, usa **Buscar actualizaciones** en la ventana de inicio o en el menú *Ayuda*. Se descarga y ofrece *Actualizar y reiniciar*.
 
