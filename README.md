@@ -59,6 +59,8 @@ Programa para escribir guiones de cine, televisión y teatro en Windows. En espa
 - **Panel de escenas:** arrastra para reordenar, asigna color y resumen, y agrega actos y secuencias.
 - **Tarjetas:** una por escena, con su resumen. Se arrastran para mover la escena en el guion.
 - **Tablero de ideas:** lienzo libre con tarjetas que se pueden ligar a una escena o convertir en una nueva.
+- **Estructuras de guion:** 52 plantillas por estructura, género o formato (tres actos, viaje del héroe, terror, sitcom, corto…). Se ponen en el tablero como tarjetas con la página ideal de cada momento.
+- **Guía en el margen:** los momentos de la estructura se ven tenues junto al guion. Se oculta con Ctrl+Shift+G y no sale en el PDF.
 
 ## Notas, metas y palabras
 
@@ -106,6 +108,7 @@ Programa para escribir guiones de cine, televisión y teatro en Windows. En espa
 | Ctrl+\ | Mostrar u ocultar el panel de escenas |
 | Ctrl+Shift+1 / 2 / 3 / 4 | Guion, tarjetas, tablero de ideas, reportes |
 | Ctrl+Shift+F | Modo concentración |
+| Ctrl+Shift+G | Mostrar u ocultar la guía de estructura |
 | Ctrl+Shift+N | Nueva nota |
 | Ctrl+Shift+A | Guardar el diálogo como alternativa |
 | Ctrl+Shift+R | Modo revisión |
